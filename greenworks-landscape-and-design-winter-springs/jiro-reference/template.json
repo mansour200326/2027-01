@@ -1,0 +1,16 @@
+{
+  "slug": "landscaping-services-landing-page-greenscape",
+  "name": "Landscaping Services Landing Page - GreenScape",
+  "preview_url": "https://jiro.build/preview/template/agency/landscaping-services-landing-page-greenscape",
+  "reference_image": "jiro-reference/template.png",
+  "reference_note": "template.png = full-page capture of the live GreenScape preview (copied from previews/r-and-d-landscaping-norristown, same template). The Jiro MCP did not finish connecting in this session (stayed 'still connecting'), so the raw template files were copied untouched from backups/jiro-raw/r-and-d-landscaping-norristown/template (originally fetched from the Jiro MCP on 2026-12-29 for c-and-r-lawn-care-waukesha). Candidate thumbnails are the Jiro CDN thumbnails cached in earlier builds.",
+  "candidates_viewed": [
+    "jiro-reference/candidates/landscaping-services-landing-page-greenscape.webp",
+    "jiro-reference/candidates/renewable-energy-and-sustainability-website-mossvine.webp",
+    "jiro-reference/candidates/fencing-company-website-postline.webp",
+    "jiro-reference/candidates/driveway-paving-company-website-kerbwell.webp",
+    "jiro-reference/candidates/moving-and-relocation-expert-personal-website-moreno.webp",
+    "jiro-reference/candidates/roofing-and-home-renovation-landing-page-ziroroof.webp"
+  ],
+  "supplementary": []
+}
