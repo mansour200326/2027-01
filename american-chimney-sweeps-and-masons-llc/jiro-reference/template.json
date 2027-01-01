@@ -1,0 +1,18 @@
+{
+  "slug": "roofing-and-home-renovation-landing-page-ziroroof",
+  "name": "Roofing and Home Renovation Landing Page - ZiroRoof",
+  "preview_url": "https://jiro.build/preview/template/agency/roofing-and-home-renovation-landing-page-ziroroof",
+  "reference_image": "jiro-reference/template.webp",
+  "reference_fullpage": "jiro-reference/template-fullpage.webp (live-preview full-page capture; scroll-driven sections appear blank in a static capture)",
+  "candidates_viewed": [
+    "jiro-reference/candidates/construction-companies-landing-page-brizon.webp",
+    "jiro-reference/candidates/construction-company-agency-landing-page-konstuck.webp",
+    "jiro-reference/candidates/driveway-paving-company-website-kerbwell.webp",
+    "jiro-reference/candidates/fencing-company-website-postline.webp",
+    "jiro-reference/candidates/neoclassical-master-locksmith-website-clavis.webp",
+    "jiro-reference/candidates/roofing-and-home-renovation-landing-page-ziroroof.webp",
+    "jiro-reference/candidates/solo-plumber-service-dunny.webp"
+  ],
+  "supplementary": [],
+  "source_note": "The Jiro MCP server never connected in this session. Candidate thumbnails are cdn.jiro.build thumbnails cached by earlier builds (all opened with Read). Template code: the untouched cached get_component payload (backups/jiro-raw/a-1-seamless-guttering-weaverville/template/), copied to backups/jiro-raw/american-chimney-sweeps-and-masons-llc/template/. The Vite port reuses the same porting fixes as the previous Fannan-passed ZiroRoof port (albertos-handyman-services-milford): hash routes, intro <=0.9s, word-wrapping h1, WhyUs bar fix, Works tag fix, Team widths."
+}
