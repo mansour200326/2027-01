@@ -1,0 +1,19 @@
+{
+  "slug": "kids-learning-academy-landing-page-playora",
+  "name": "Kids Learning Academy Landing Page - Playora",
+  "preview_url": "https://jiro.build/preview/template/education-careers/kids-learning-academy-landing-page-playora",
+  "reference_image": "jiro-reference/template.webp",
+  "reference_image_live_full": "jiro-reference/template-live-full.webp",
+  "candidates_viewed": [
+    "kids-learning-academy-landing-page-playora",
+    "pet-daycare-landing-page-pawvie",
+    "pet-grooming-landing-page-pawlio",
+    "house-cleaning-landing-page-claritas",
+    "ai-english-learning-tutor-landing-page-learnai",
+    "longevity-wellness-landing-page-olea",
+    "ai-learning-meetup-landing-page-monday",
+    "popcorn-shop-landing-page-snozy"
+  ],
+  "supplementary": [],
+  "note": "Jiro MCP did not connect on 2027-01-01 (stuck 'connecting', then needed authentication in this non-interactive session). Template files are the raw Playora files fetched for earlier childcare builds (copied untouched to backups/jiro-raw/discovery-learning-center-llc-beaumont/template/); candidate thumbnails are the cached cdn.jiro.build thumbnails."
+}
