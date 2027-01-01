@@ -1,0 +1,19 @@
+{
+  "slug": "moving-and-relocation-expert-personal-website-moreno",
+  "name": "Moving And Relocation Expert Personal Website - Moreno",
+  "preview_url": "https://jiro.build/preview/template/professional-services/moving-and-relocation-expert-personal-website-moreno",
+  "reference_image": "jiro-reference/template.jpg",
+  "reference_images_extra": ["jiro-reference/template-hero.webp", "jiro-reference/template-thumbnail.webp"],
+  "candidates_viewed": [
+    "jiro-reference/candidates/moving-and-relocation-expert-personal-website-moreno.webp",
+    "jiro-reference/candidates/solo-plumber-service-dunny.webp",
+    "jiro-reference/candidates/roofing-and-home-renovation-landing-page-ziroroof.webp",
+    "jiro-reference/candidates/construction-company-agency-landing-page-konstuck.webp",
+    "jiro-reference/candidates/hvac-and-ac-repair-landing-page-airfix.webp",
+    "jiro-reference/candidates/house-cleaning-landing-page-claritas.webp",
+    "jiro-reference/candidates/electrician-website-ampwell.webp",
+    "jiro-reference/candidates/plumber-agency-landing-page-poolish.webp"
+  ],
+  "supplementary": [],
+  "reference_note": "The Jiro MCP stayed 'connecting' for this whole session, so the candidate thumbnails are the cdn.jiro.build thumbnails cached by earlier builds, and the raw template files are the untouched Moreno get_component payload (parts 1-3) from backups/jiro-raw/jack-of-all-trades-handyman-paris-tn/template/, copied to backups/jiro-raw/dustins-home-solutions/template/. template.jpg = the untouched Moreno template rendered top to bottom at 1440x900 (same capture as earlier Moreno builds)."
+}
