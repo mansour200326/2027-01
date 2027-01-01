@@ -1,0 +1,16 @@
+{
+  "slug": "house-cleaning-landing-page-claritas",
+  "name": "House Cleaning Landing Page - Claritas",
+  "preview_url": "https://jiro.build/preview/template/professional-services/house-cleaning-landing-page-claritas",
+  "reference_image": "jiro-reference/template.webp",
+  "extra_reference_images": ["jiro-reference/template-full-live.webp"],
+  "candidates_viewed": [
+    "jiro-reference/candidates/house-cleaning-landing-page-claritas.webp",
+    "jiro-reference/candidates/cleaning-agency-landing-page-cleaners.webp",
+    "jiro-reference/candidates/carpet-cleaning-service-website-woolbright.webp",
+    "jiro-reference/candidates/moving-and-relocation-expert-personal-website-moreno.webp"
+  ],
+  "supplementary": [],
+  "removed_sections": ["Result (before/after slider): no real before/after photos exist for this business"],
+  "source_note": "Jiro MCP stayed 'connecting' for this whole session (2027-01-01). Candidate thumbnails are genuine cdn.jiro.build previews from the local cache; the full Claritas template files (fetched earlier via mcp__jiro__get_component) were copied untouched to backups/jiro-raw/ashley-the-cleaning-bee-llc-carlisle/template/. Code base = the Fannan-passed Vite port of Claritas (ebenezer -> karens-cleaning-service-montgomery), every fact replaced."
+}
