@@ -1,0 +1,20 @@
+{
+  "slug": "videography-portfolio-landing-page-brooks",
+  "name": "Videography Portfolio Landing Page - Brooks",
+  "preview_url": "https://jiro.build/preview/template/portfolio/videography-portfolio-landing-page-brooks",
+  "reference_image": "jiro-reference/template.png",
+  "reference_fullpage": "jiro-reference/template-fullpage.webp (live preview full-page capture; pinned/scroll sections show blank in a static capture)",
+  "thumbnail": "jiro-reference/candidates/videography-portfolio-landing-page-brooks.webp",
+  "candidates_viewed": [
+    "jiro-reference/candidates/videography-portfolio-landing-page-brooks.webp",
+    "jiro-reference/candidates/photography-portfolio-landing-page-capture.webp",
+    "jiro-reference/candidates/open-air-portrait-photography-studio-website-ostra.webp",
+    "jiro-reference/candidates/video-photography-agency-landing-page.webp",
+    "jiro-reference/candidates/wedding-film-studio-website-solenne.webp",
+    "jiro-reference/candidates/weeding-event-landing-page-markus.webp",
+    "jiro-reference/candidates/architectural-photography-studio-website-velin.webp",
+    "jiro-reference/candidates/commercial-photography-studio-website-kadra.webp"
+  ],
+  "excluded_same_city": [],
+  "supplementary": []
+}
