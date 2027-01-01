@@ -1,0 +1,18 @@
+{
+  "slug": "roofing-and-home-renovation-landing-page-ziroroof",
+  "name": "Roofing and Home Renovation Landing Page - ZiroRoof",
+  "preview_url": "https://jiro.build/preview/template/agency/roofing-and-home-renovation-landing-page-ziroroof",
+  "reference_image": "jiro-reference/template.webp",
+  "reference_fullpage": "jiro-reference/template-fullpage.webp (live-preview full-page capture; scroll-driven sections appear blank in a static capture)",
+  "candidates_viewed": [
+    "jiro-reference/candidates/roofing-and-home-renovation-landing-page-ziroroof.webp",
+    "jiro-reference/candidates/construction-company-agency-landing-page-konstuck.webp",
+    "jiro-reference/candidates/construction-companies-landing-page-brizon.webp",
+    "jiro-reference/candidates/interior-design-studio-website-oriel.webp",
+    "jiro-reference/candidates/solo-plumber-service-dunny.webp",
+    "jiro-reference/candidates/moving-and-relocation-expert-personal-website-moreno.webp",
+    "jiro-reference/candidates/house-cleaning-landing-page-claritas.webp"
+  ],
+  "supplementary": [],
+  "source_note": "The Jiro MCP server did not connect in this session (it stayed 'connecting' and then needed auth). The candidate thumbnails are the cdn.jiro.build thumbnails cached by earlier builds. The template code is the untouched raw get_component payload (parts 1+2) cached at backups/jiro-raw/apex-walls-and-paint-corpus-christi/template/, copied to backups/jiro-raw/albertos-handyman-services-milford/template/. template-fullpage.webp is copied from previews/aa-and-son-construction-latham (same template)."
+}
