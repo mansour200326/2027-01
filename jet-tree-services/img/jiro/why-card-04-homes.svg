@@ -1,0 +1,12 @@
+<svg width="249" height="260" viewBox="0 0 249 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M14 246H235" stroke="#555555" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M30 246V128L92 78L154 128V246" stroke="#555555" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M74 246V190H110V246" stroke="#555555" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M154 246V60H222V246" stroke="#555555" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M176 92H200M176 124H200M176 156H200M176 188H200" stroke="#D4136F" stroke-width="5.4" stroke-linecap="round"/>
+<g opacity="0.6" filter="url(#blur)"><path d="M176 92H200M176 124H200M176 156H200M176 188H200" stroke="#D4136F" stroke-width="5.4" stroke-linecap="round"/></g>
+<path d="M92 20C70 20 56 36 58 54C44 58 38 72 44 84C50 96 66 98 76 92H108C118 98 134 96 140 84C146 72 140 58 126 54C128 36 114 20 92 20Z" stroke="#D4136F" stroke-width="5.4" stroke-linejoin="round"/>
+<g opacity="0.6" filter="url(#blur)"><path d="M92 20C70 20 56 36 58 54C44 58 38 72 44 84C50 96 66 98 76 92H108C118 98 134 96 140 84C146 72 140 58 126 54C128 36 114 20 92 20Z" stroke="#D4136F" stroke-width="5.4" stroke-linejoin="round"/></g>
+<path d="M92 50V78" stroke="#D4136F" stroke-width="5.4" stroke-linecap="round"/>
+<defs><filter id="blur" x="0" y="0" width="249" height="260" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="5.4"/></filter></defs>
+</svg>
