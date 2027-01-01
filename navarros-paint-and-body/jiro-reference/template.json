@@ -1,0 +1,18 @@
+{
+  "slug": "local-auto-repair-shop-landing-page-motoriam",
+  "name": "Local Auto Repair Shop Landing Page - Motoriam",
+  "preview_url": "https://jiro.build/preview/template/local-services/local-auto-repair-shop-landing-page-motoriam",
+  "page_url": "https://jiro.build/templates/local-services/local-auto-repair-shop-landing-page-motoriam",
+  "reference_image": "jiro-reference/template.webp",
+  "reference_image_fullpage": "jiro-reference/template-fullpage.webp",
+  "candidates_viewed": [
+    "local-auto-repair-shop-landing-page-motoriam",
+    "car-dealership-website-torvex",
+    "mobile-car-detailing-landing-page-caroxy",
+    "hvac-and-ac-repair-landing-page-airfix",
+    "paint-colour-brand-website-ochra",
+    "premium-emergency-locksmith-website-tumbler"
+  ],
+  "supplementary": [],
+  "source_note": "Jiro MCP did not connect this session. Template files are the untouched Motoriam raw files already fetched from Jiro (backups/jiro-raw/navarros-paint-and-body/template/, copied from backups/jiro-raw/acer-auto-body/template/). Candidate thumbnails are Jiro CDN thumbnails saved by earlier builds."
+}
