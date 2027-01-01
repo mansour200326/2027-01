@@ -1,0 +1,18 @@
+{
+  "slug": "premium-beauty-salon-website-astrox",
+  "name": "Premium Beauty Salon Website - Astrox",
+  "preview_url": "https://jiro.build/preview/template/local-services/premium-beauty-salon-website-astrox",
+  "thumbnail_url": "https://cdn.jiro.build/thumbnails/templates/premium-beauty-salon-website-astrox-451778f6.webp",
+  "reference_image": "jiro-reference/template.png",
+  "reference_image_full": "jiro-reference/template-full.webp",
+  "candidates_viewed": [
+    "jiro-reference/candidates/premium-beauty-salon-website-astrox.webp",
+    "jiro-reference/candidates/neoclassical-master-locksmith-website-clavis.webp",
+    "jiro-reference/candidates/premium-emergency-locksmith-website-tumbler.webp",
+    "jiro-reference/candidates/personal-gym-trainer-landing-page-morrison.webp",
+    "jiro-reference/candidates/therapy-and-spa-landing-page-glowence.webp",
+    "jiro-reference/candidates/moving-and-relocation-expert-personal-website-moreno.webp"
+  ],
+  "supplementary": [],
+  "source_note": "The Jiro MCP server stayed in 'still connecting / needs authentication' for this whole non-interactive run, so mcp__jiro__* could not be called. Template payload = the untouched raw Jiro backup of the same slug (originally fetched via mcp__jiro__get_component for qs-barbershop-billings, parts 1-2), copied to backups/jiro-raw/the-mens-room-pearl/template/. Astrox thumbnail re-downloaded fresh from cdn.jiro.build today; other candidate thumbnails are cdn.jiro.build catalogue thumbnails saved by earlier builds. template.png / template-full.webp are live-preview screenshots of this slug from an earlier Astrox build. The Vite port started from the 1:1 Astrox port used for will-lima-the-barber-west-warwick (same slug), with every word, photo and colour replaced."
+}
