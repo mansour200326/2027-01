@@ -1,0 +1,19 @@
+{
+  "slug": "kids-learning-academy-landing-page-playora",
+  "name": "Kids Learning Academy Landing Page - Playora",
+  "preview_url": "https://jiro.build/preview/template/education-careers/kids-learning-academy-landing-page-playora",
+  "reference_image": "jiro-reference/template.webp",
+  "reference_image_live_full": "jiro-reference/template-live-full.webp",
+  "candidates_viewed": [
+    "kids-learning-academy-landing-page-playora",
+    "pet-daycare-landing-page-pawvie",
+    "pet-grooming-landing-page-pawlio",
+    "house-cleaning-landing-page-claritas",
+    "ai-english-learning-tutor-landing-page-learnai",
+    "ai-learning-meetup-landing-page-monday",
+    "longevity-wellness-landing-page-olea",
+    "popcorn-shop-landing-page-snozy"
+  ],
+  "supplementary": [],
+  "note": "Jiro MCP needed re-authentication on 2027-01-01 and could not connect in this non-interactive session. Template code = the raw Playora payload fetched through the MCP for earlier childcare builds (copied to backups/jiro-raw/little-adventures-preschool-daycare-wichita/template/); candidate thumbnails = cached cdn.jiro.build thumbnails (viewed with Read). Template media (hero video, Story Bg video, card and step illustrations, pink paper, train) re-downloaded from cdn.jiro.build and hosted locally."
+}
