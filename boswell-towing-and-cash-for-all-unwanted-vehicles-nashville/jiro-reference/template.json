@@ -1,0 +1,17 @@
+{
+  "slug": "electrician-website-ampwell",
+  "name": "Electrician Website - Ampwell",
+  "preview_url": "https://jiro.build/preview/template/local-services/electrician-website-ampwell",
+  "reference_image": "jiro-reference/template.png",
+  "reference_images_extra": ["jiro-reference/template-mobile.webp", "jiro-reference/candidates/electrician-website-ampwell.webp"],
+  "reference_note": "template.png = full-page capture of the live Ampwell preview (1440 wide; the scroll-driven service cards show blank in a static capture), copied from previews/618-electric-du-quoin (same template). Jiro MCP did not connect in this session; raw template files are the untouched get_component payload saved in backups/jiro-raw/<id>/template/.",
+  "candidates_viewed": [
+    "jiro-reference/candidates/electrician-website-ampwell.webp",
+    "jiro-reference/candidates/local-auto-repair-shop-landing-page-motoriam.webp",
+    "jiro-reference/candidates/mobile-car-detailing-landing-page-caroxy.webp",
+    "jiro-reference/candidates/moving-and-relocation-expert-personal-website-moreno.webp",
+    "jiro-reference/candidates/driveway-paving-company-website-kerbwell.webp",
+    "jiro-reference/candidates/solo-plumber-service-dunny.webp"
+  ],
+  "supplementary": []
+}
