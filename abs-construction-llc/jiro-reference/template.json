@@ -1,0 +1,17 @@
+{
+  "slug": "construction-company-agency-landing-page-konstuck",
+  "name": "Construction Company Agency Landing Page - KonsTuck",
+  "preview_url": "https://jiro.build/preview/template/real-estate-construction/construction-company-agency-landing-page-konstuck",
+  "reference_image": "jiro-reference/template.jpg",
+  "reference_thumbnail": "jiro-reference/template-thumbnail.webp",
+  "candidates_viewed": [
+    "construction-company-agency-landing-page-konstuck",
+    "construction-companies-landing-page-brizon",
+    "driveway-paving-company-website-kerbwell",
+    "roofing-and-home-renovation-landing-page-ziroroof",
+    "landscaping-services-landing-page-greenscape",
+    "fencing-company-website-postline"
+  ],
+  "supplementary": [],
+  "source_note": "Jiro MCP did not connect this session (2027-01-01). Template files are the untouched Jiro get_component payload saved on 2026-12-30 (backups/jiro-raw/all-out-plumbing-excavation-middleburg-heights/template/, copied to backups/jiro-raw/abs-construction-llc/template/). Candidate thumbnails are cdn.jiro.build thumbnails saved by earlier builds."
+}
