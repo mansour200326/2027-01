@@ -1,0 +1,20 @@
+{
+  "slug": "premium-beauty-salon-website-astrox",
+  "name": "Premium Beauty Salon Website - Astrox",
+  "preview_url": "https://jiro.build/preview/template/local-services/premium-beauty-salon-website-astrox",
+  "reference_image": "jiro-reference/template.jpg",
+  "reference_thumbnail": "jiro-reference/template-thumb.webp",
+  "candidates_viewed": [
+    "premium-beauty-salon-website-astrox",
+    "therapy-and-spa-landing-page-glowence",
+    "skin-care-landing-page-natural",
+    "skin-care-shop-landing-page-nira",
+    "longevity-wellness-landing-page-olea",
+    "open-air-portrait-photography-studio-website-ostra",
+    "womens-skincare-e-commerce-website-petalle",
+    "contemporary-dance-studio-website-aerine"
+  ],
+  "candidate_images": "jiro-reference/candidates/<slug>.webp",
+  "supplementary": [],
+  "source_note": "Jiro MCP stayed in 'still connecting' state for this whole session (2027-01-01). Candidate thumbnails are Jiro CDN thumbnails cached on this box from earlier builds; raw template files are the untouched cached Jiro get_component payload (backups/jiro-raw/amber-kaczmarek-makeup/template, same md5 as the other Astrox fetches), copied to backups/jiro-raw/structured-by-kristal-deer-park/template/. template.jpg is the stacked live-preview capture saved by an earlier Astrox build."
+}
