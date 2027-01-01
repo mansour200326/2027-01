@@ -1,0 +1,18 @@
+{
+  "slug": "premium-beauty-salon-website-astrox",
+  "name": "Premium Beauty Salon Website - Astrox",
+  "preview_url": "https://jiro.build/preview/template/local-services/premium-beauty-salon-website-astrox",
+  "thumbnail_url": "https://cdn.jiro.build/thumbnails/templates/premium-beauty-salon-website-astrox-451778f6.webp",
+  "reference_image": "jiro-reference/template.png",
+  "reference_image_full": "jiro-reference/template-full.webp",
+  "candidates_viewed": [
+    "jiro-reference/candidates/premium-beauty-salon-website-astrox.webp",
+    "jiro-reference/candidates/premium-emergency-locksmith-website-tumbler.webp",
+    "jiro-reference/candidates/moving-and-relocation-expert-personal-website-moreno.webp",
+    "jiro-reference/candidates/japanese-yakitori-restaurant-website-hibana.webp",
+    "jiro-reference/candidates/burger-landing-page-ferro.webp",
+    "jiro-reference/candidates/creative-studio-landing-page-quantum.webp"
+  ],
+  "supplementary": [],
+  "source_note": "The Jiro MCP server would not connect in this non-interactive run (mcp__jiro__* unavailable), so the template payload is the untouched raw Jiro backup of the same slug (backups/jiro-raw/qs-barbershop-billings/template, fetched earlier via mcp__jiro__get_component), copied to backups/jiro-raw/havasus-cut-lounge-lake-havasu-city/template/. The Astrox thumbnail was re-downloaded fresh from cdn.jiro.build; the other candidate thumbnails are the cdn.jiro.build catalogue thumbnails saved by earlier builds. template.png / template-full.webp are the live-preview screenshots of this slug saved by the Lakeland build."
+}
