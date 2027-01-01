@@ -1,0 +1,19 @@
+{
+  "slug": "premium-beauty-salon-website-astrox",
+  "name": "Premium Beauty Salon Website - Astrox",
+  "preview_url": "https://jiro.build/preview/template/local-services/premium-beauty-salon-website-astrox",
+  "thumbnail_url": "https://cdn.jiro.build/thumbnails/templates/premium-beauty-salon-website-astrox-451778f6.webp",
+  "reference_image": "jiro-reference/template.png",
+  "reference_image_full": "jiro-reference/template-full.webp",
+  "candidates_viewed": [
+    "jiro-reference/candidates/premium-beauty-salon-website-astrox.webp",
+    "jiro-reference/candidates/neoclassical-master-locksmith-website-clavis.webp",
+    "jiro-reference/candidates/premium-emergency-locksmith-website-tumbler.webp",
+    "jiro-reference/candidates/japanese-yakitori-restaurant-website-hibana.webp",
+    "jiro-reference/candidates/pizzeria-landing-page-pala.webp",
+    "jiro-reference/candidates/moving-and-relocation-expert-personal-website-moreno.webp",
+    "jiro-reference/candidates/locksmith-local-services-website-wardlock.webp"
+  ],
+  "supplementary": [],
+  "source_note": "The Jiro MCP server was still connecting / needed re-auth in this non-interactive run, so mcp__jiro__* tools were not callable. Template files come from the untouched Jiro payload of the same slug (backups/jiro-raw/qs-barbershop-billings/template, fetched via mcp__jiro__get_component), copied to backups/jiro-raw/eds-barber-shop-providence/template/. Candidate thumbnails are the cdn.jiro.build catalogue thumbnails saved by earlier builds; template.png is the live-preview screenshot saved by an earlier Astrox build."
+}
