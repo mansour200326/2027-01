@@ -1,0 +1,20 @@
+{
+  "slug": "open-air-portrait-photography-studio-website-ostra",
+  "name": "Open Air Portrait Photography Studio Website - Ostra",
+  "preview_url": "https://jiro.build/preview/template/portfolio/open-air-portrait-photography-studio-website-ostra",
+  "reference_image": "jiro-reference/template.png",
+  "reference_image_mobile": "jiro-reference/template-mobile.webp",
+  "thumbnail": "jiro-reference/template-thumbnail.webp",
+  "candidates_viewed": [
+    "jiro-reference/candidates/open-air-portrait-photography-studio-website-ostra.webp",
+    "jiro-reference/candidates/weeding-event-landing-page-markus.webp",
+    "jiro-reference/candidates/therapy-and-spa-landing-page-glowence.webp",
+    "jiro-reference/candidates/premium-beauty-salon-website-astrox.webp",
+    "jiro-reference/candidates/wedding-film-studio-website-solenne.webp",
+    "jiro-reference/candidates/photography-portfolio-landing-page-capture.webp",
+    "jiro-reference/candidates/skin-care-landing-page-natural.webp",
+    "jiro-reference/candidates/life-coach-landing-page-kane.webp"
+  ],
+  "supplementary": [],
+  "source_note": "Jiro MCP stayed in 'connecting' state for this whole run. Candidate thumbnails and the untouched raw template (part1/part2 + files) were copied from the box's earlier Jiro MCP fetches (backups/jiro-raw/lumi-re/template, from ashley-iverson-photography-central-wisconsin). The Vite port of the template files started from the box's existing Ostra port (make-up-glam-by-ana-esmeralda-spokane), with every piece of content replaced."
+}
