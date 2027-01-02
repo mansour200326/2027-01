@@ -1,0 +1,20 @@
+{
+  "slug": "real-estate-listing-website-luxterra",
+  "name": "Real Estate Listing Website - Luxterra",
+  "preview_url": "https://jiro.build/preview/template/real-estate-construction/real-estate-listing-website-luxterra",
+  "reference_image": "jiro-reference/template.png",
+  "reference_walk": "jiro-reference/template-walk.webp",
+  "reference_thumbnail": "jiro-reference/template-thumb.webp",
+  "candidates_viewed": [
+    "real-estate-listing-website-luxterra",
+    "construction-companies-landing-page-brizon",
+    "construction-company-agency-landing-page-konstuck",
+    "roofing-and-home-renovation-landing-page-ziroroof",
+    "interior-design-studio-website-oriel",
+    "real-estate-agent-personal-website-anderson",
+    "renewable-energy-and-sustainability-website-mossvine"
+  ],
+  "excluded_same_city": [],
+  "supplementary": [],
+  "source_note": "Jiro MCP stayed in 'still connecting' for this whole session (2027-01-02), so search_components/get_component could not be called. Template code = the untouched Luxterra get_component payload already on the box (backups/jiro-raw/appalachian-property-mgt-asheville/template/), copied to backups/jiro-raw/ark-homes-lima/template/. Candidate images are cdn.jiro.build thumbnails saved by earlier builds, each opened and viewed before choosing."
+}
