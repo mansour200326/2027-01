@@ -1,0 +1,20 @@
+{
+  "slug": "pet-daycare-landing-page-pawvie",
+  "name": "Pet Daycare Landing Page - Pawvie",
+  "preview_url": "https://jiro.build/preview/template/local-services/pet-daycare-landing-page-pawvie",
+  "reference_image": "jiro-reference/template.jpg",
+  "reference_thumbnail": "jiro-reference/template-thumb.webp",
+  "candidates_viewed": [
+    "jiro-reference/candidates/pet-daycare-landing-page-pawvie.webp",
+    "jiro-reference/candidates/pet-grooming-landing-page-pawlio.webp",
+    "jiro-reference/candidates/animal-rescue-and-shelter-website-pawguardian.webp",
+    "jiro-reference/candidates/kids-learning-academy-landing-page-playora.webp",
+    "jiro-reference/candidates/pet-food-landing-page-wildkin.webp",
+    "jiro-reference/candidates/premium-beauty-salon-website-astrox.webp",
+    "jiro-reference/candidates/therapy-and-spa-landing-page-glowence.webp",
+    "jiro-reference/candidates/moving-and-relocation-expert-personal-website-moreno.webp",
+    "jiro-reference/candidates/house-cleaning-landing-page-claritas.webp"
+  ],
+  "supplementary": [],
+  "source_note": "Jiro MCP stayed in 'connecting / needs authentication' for this whole session (2027-01-02). Candidate thumbnails (Jiro CDN images) and the full Pawvie template (10 component files, originally fetched with mcp__jiro__get_component, parts 1-2) came from local caches of earlier builds; raw files copied untouched to backups/jiro-raw/dog-day-afternoon-canine-social-club/template/. Same-city check (Jackson, MS): only greenscape used, so Pawvie is allowed."
+}
