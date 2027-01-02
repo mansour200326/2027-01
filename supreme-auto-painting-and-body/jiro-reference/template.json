@@ -1,0 +1,16 @@
+{
+  "slug": "local-auto-repair-shop-landing-page-motoriam",
+  "name": "Local Auto Repair Shop Landing Page - Motoriam",
+  "preview_url": "https://jiro.build/preview/template/local-services/local-auto-repair-shop-landing-page-motoriam",
+  "reference_image": "jiro-reference/template.jpg",
+  "reference_note": "template.jpg = full-page capture of the live Motoriam preview (copied from previews/no-limit-automotive-beaver-falls, same template). Jiro MCP did not connect in this session; candidate thumbnails are the Jiro CDN thumbnails saved by earlier builds.",
+  "candidates_viewed": [
+    "jiro-reference/candidates/local-auto-repair-shop-landing-page-motoriam.webp",
+    "jiro-reference/candidates/mobile-car-detailing-landing-page-caroxy.webp",
+    "jiro-reference/candidates/construction-company-agency-landing-page-konstuck.webp",
+    "jiro-reference/candidates/construction-companies-landing-page-brizon.webp",
+    "jiro-reference/candidates/electrician-website-ampwell.webp",
+    "jiro-reference/candidates/driveway-paving-company-website-kerbwell.webp"
+  ],
+  "supplementary": []
+}
