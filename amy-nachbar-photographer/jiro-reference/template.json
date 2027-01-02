@@ -1,0 +1,21 @@
+{
+  "slug": "videography-portfolio-landing-page-brooks",
+  "name": "Videography Portfolio Landing Page - Brooks",
+  "preview_url": "https://jiro.build/preview/template/portfolio/videography-portfolio-landing-page-brooks",
+  "reference_image": "jiro-reference/template.png",
+  "extra_reference_images": [
+    "jiro-reference/template-mobile.webp"
+  ],
+  "candidates_viewed": [
+    "jiro-reference/candidates/videography-portfolio-landing-page-brooks.webp",
+    "jiro-reference/candidates/video-photography-agency-landing-page.webp",
+    "jiro-reference/candidates/photography-portfolio-landing-page-capture.webp",
+    "jiro-reference/candidates/open-air-portrait-photography-studio-website-ostra.webp",
+    "jiro-reference/candidates/commercial-photography-studio-website-kadra.webp",
+    "jiro-reference/candidates/architectural-photography-studio-website-velin.webp",
+    "jiro-reference/candidates/wedding-film-studio-website-solenne.webp",
+    "jiro-reference/candidates/video-editor-portfolio-website-kinetix.webp"
+  ],
+  "supplementary": [],
+  "full_page_reference": "backups/jiro-raw/amy-nachbar-photographer/reference/template-full.png (1440x23168, kept out of staging: exceeds WebP 16383 px limit in publisher)"
+}
