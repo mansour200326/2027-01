@@ -1,0 +1,17 @@
+{
+  "slug": "construction-company-agency-landing-page-konstuck",
+  "name": "Construction Company Agency Landing Page - KonsTuck",
+  "preview_url": "https://jiro.build/preview/template/real-estate-construction/construction-company-agency-landing-page-konstuck",
+  "reference_image": "jiro-reference/template.png",
+  "reference_thumbnail": "jiro-reference/template-thumbnail.webp",
+  "candidates_viewed": [
+    "jiro-reference/candidates/construction-company-agency-landing-page-konstuck.webp",
+    "jiro-reference/candidates/local-auto-repair-shop-landing-page-motoriam.webp",
+    "jiro-reference/candidates/construction-companies-landing-page-brizon.webp",
+    "jiro-reference/candidates/fencing-company-website-postline.webp",
+    "jiro-reference/candidates/hvac-and-ac-repair-landing-page-airfix.webp",
+    "jiro-reference/candidates/pest-control-agency-landing-page-pestguard.webp"
+  ],
+  "supplementary": [],
+  "source_note": "Jiro MCP did not connect in this session. Template files are the untouched raw mcp__jiro__get_component output saved on 2026-12-24 (backups/jiro-raw/magrips-welding-and-fabrications/template), copied to backups/jiro-raw/baker-welding/template. Candidate thumbnails are Jiro cdn thumbnails already on the box from earlier builds."
+}
