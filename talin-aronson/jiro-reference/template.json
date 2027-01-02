@@ -1,0 +1,22 @@
+{
+  "slug": "copywriter-portfolio-landing-page-rodney",
+  "name": "Copywriter Portfolio Landing Page - Rodney",
+  "preview_url": "https://jiro.build/preview/template/portfolio/copywriter-portfolio-landing-page-rodney",
+  "reference_image": "jiro-reference/template.jpg",
+  "reference_images_extra": ["jiro-reference/template-thumb.webp"],
+  "candidates_viewed": [
+    "copywriter-portfolio-landing-page-rodney",
+    "accountant-portfolio-landing-page-dymas",
+    "law-firm-website-marlowe-hart",
+    "finance-management-landing-page-finsyc",
+    "business-consulting-agency-landing-page-consutech",
+    "business-growth-consulting-agency-landing-page-lumora",
+    "investment-firm-landing-page-bluepeak",
+    "lawyer-portfolio-landing-page-alex",
+    "life-coach-landing-page-kane",
+    "writer-portfolio-landing-page-elias-ward",
+    "moving-and-relocation-expert-personal-website-moreno"
+  ],
+  "supplementary": [],
+  "source_note": "Jiro MCP stayed in 'connecting' state for this whole session (2027-01-02). Candidate thumbnails are the cdn.jiro.build images saved by earlier builds, copied into candidates/ and viewed again with Read. Template code is the untouched get_component payload from backups/jiro-raw/amplified-copy/template/ (copied to backups/jiro-raw/talin-aronson/template/); reference image is the full-page live-preview capture saved for amplified-copy."
+}
