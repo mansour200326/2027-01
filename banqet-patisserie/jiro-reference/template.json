@@ -1,0 +1,17 @@
+{
+  "slug": "artisan-gelato-shop-website-polka",
+  "name": "Artisan Gelato Shop Website - Polka",
+  "preview_url": "https://jiro.build/preview/template/food-drink/artisan-gelato-shop-website-polka",
+  "reference_image": "jiro-reference/template.png",
+  "thumbnail": "jiro-reference/template-thumbnail.webp",
+  "candidates_viewed": [
+    "jiro-reference/candidates/artisan-gelato-shop-website-polka.webp",
+    "jiro-reference/candidates/bekary-shop-landing-page-daisy.webp",
+    "jiro-reference/candidates/catering-service-landing-page-tasty-feast.webp",
+    "jiro-reference/candidates/coffee-shop-ecommerce-landing-page-laounge.webp",
+    "jiro-reference/candidates/japanese-yakitori-restaurant-website-hibana.webp",
+    "jiro-reference/candidates/restaurant-landing-page-rumindo.webp"
+  ],
+  "supplementary": [],
+  "source_note": "Jiro MCP needed authentication and did not connect on 2027-01-02 (non-interactive session). Candidate thumbnails are real Jiro thumbnails cached on this box; template files are the untouched cached Jiro payload (backups/jiro-raw/banqet-patisserie/template, copied from the connies-bakery-kingstree fetch). Reference image = full-page screenshot of the live Jiro preview (same file used for baby-got-bundt-cakes). Not used in Florence, AL (city_templates.py lists only postline and playora there)."
+}
