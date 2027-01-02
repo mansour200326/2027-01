@@ -1,0 +1,21 @@
+{
+  "slug": "real-estate-agent-personal-website-anderson",
+  "name": "Real Estate Agent Personal Website - Anderson",
+  "preview_url": "https://jiro.build/preview/template/portfolio/real-estate-agent-personal-website-anderson",
+  "reference_image": "jiro-reference/template.png",
+  "reference_image_full": "jiro-reference/template-full.webp",
+  "candidates_viewed": [
+    "real-estate-agent-personal-website-anderson",
+    "real-estate-listing-website-luxterra",
+    "real-estate-landing-page-ospey",
+    "real-estate-agency-website-doma",
+    "luxury-real-estate-website-altura",
+    "real-estate-landing-page-oeste",
+    "premium-residential-property-landing-page-estemate",
+    "london-luxury-estate-agency-website-ashcombe",
+    "boutique-brick-apartments-website-kilnworth"
+  ],
+  "excluded_same_city": ["solo-plumber-service-dunny"],
+  "supplementary": [],
+  "source_note": "Jiro MCP did not connect in this session (auth/still connecting). Raw Anderson files are the untouched Jiro payload already on the box (backups/jiro-raw/samantha-broughman-realtor-davison/template/, originally fetched for teri-kleinen-real-estate), copied to backups/jiro-raw/brandi-barber-realtor/template/. Candidate thumbnails are Jiro CDN images saved by earlier builds."
+}
