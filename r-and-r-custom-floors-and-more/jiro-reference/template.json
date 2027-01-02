@@ -1,0 +1,22 @@
+{
+  "slug": "construction-company-agency-landing-page-konstuck",
+  "name": "Construction Company Agency Landing Page - KonsTuck",
+  "preview_url": "https://jiro.build/preview/template/real-estate-construction/construction-company-agency-landing-page-konstuck",
+  "reference_image": "jiro-reference/template.jpg",
+  "reference_thumbnail": "jiro-reference/template-thumbnail.webp",
+  "candidates_viewed": [
+    "construction-company-agency-landing-page-konstuck",
+    "driveway-paving-company-website-kerbwell",
+    "furniture-showroom-landing-page-hg",
+    "fencing-company-website-postline",
+    "carpet-cleaning-service-website-woolbright",
+    "interior-design-studio-website-oriel",
+    "construction-companies-landing-page-brizon",
+    "roofing-and-home-renovation-landing-page-ziroroof",
+    "moving-and-relocation-expert-personal-website-moreno",
+    "hvac-and-ac-repair-landing-page-airfix",
+    "landscaping-services-landing-page-greenscape"
+  ],
+  "supplementary": [],
+  "source_note": "Jiro MCP did not connect this session (2027-01-01, 'still connecting' then 'did not connect'). Template files are the untouched Jiro get_component payload saved on 2026-12-30 (backups/jiro-raw/all-out-plumbing-excavation-middleburg-heights/template/), copied unchanged to backups/jiro-raw/r-and-r-custom-floors-and-more/template/. Candidate thumbnails are the cdn.jiro.build thumbnails saved by earlier flooring builds (the-floor-shoppe, b-and-b-flooring, cleveland-rock-and-tile), i.e. the same set Jiro search returns for flooring. Reference image is the stitched full-page capture of the live preview from previews/abs-construction-llc/jiro-reference/."
+}

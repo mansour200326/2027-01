@@ -1,0 +1,11 @@
+<svg width="249" height="260" viewBox="0 0 249 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs><filter id="glowpin" x="0" y="0" width="249" height="260" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="6"/></filter></defs>
+<ellipse cx="124.5" cy="236" rx="78" ry="16" stroke="#555555" stroke-width="5.40513"/>
+<ellipse cx="124.5" cy="236" rx="38" ry="7" stroke="#555555" stroke-width="5.40513"/>
+<g opacity="0.6" filter="url(#glowpin)">
+<path d="M124.5 222C124.5 222 62 152 62 98C62 63.5 90 35.5 124.5 35.5C159 35.5 187 63.5 187 98C187 152 124.5 222 124.5 222Z" stroke="#CB1F27" stroke-width="5.40513" stroke-linejoin="round"/>
+</g>
+<path d="M124.5 222C124.5 222 62 152 62 98C62 63.5 90 35.5 124.5 35.5C159 35.5 187 63.5 187 98C187 152 124.5 222 124.5 222Z" stroke="#CB1F27" stroke-width="5.40513" stroke-linejoin="round"/>
+<circle cx="124.5" cy="97" r="26" stroke="#555555" stroke-width="5.40513"/>
+<circle cx="124.5" cy="97" r="9" fill="#CB1F27"/>
+</svg>
