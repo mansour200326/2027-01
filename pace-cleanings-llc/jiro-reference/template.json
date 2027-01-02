@@ -1,0 +1,17 @@
+{
+  "slug": "house-cleaning-landing-page-claritas",
+  "name": "House Cleaning Landing Page - Claritas",
+  "preview_url": "https://jiro.build/preview/template/professional-services/house-cleaning-landing-page-claritas",
+  "reference_image": "jiro-reference/template.webp",
+  "extra_reference_images": ["jiro-reference/template-full-live.webp"],
+  "candidates_viewed": [
+    "jiro-reference/candidates/house-cleaning-landing-page-claritas.webp",
+    "jiro-reference/candidates/cleaning-agency-landing-page-cleaners.webp",
+    "jiro-reference/candidates/carpet-cleaning-service-website-woolbright.webp",
+    "jiro-reference/candidates/moving-and-relocation-expert-personal-website-moreno.webp",
+    "jiro-reference/candidates/pest-control-agency-landing-page-pestguard.webp",
+    "jiro-reference/candidates/hvac-and-ac-repair-landing-page-airfix.webp"
+  ],
+  "supplementary": [],
+  "source_note": "Jiro MCP stayed 'still connecting' for this whole session (2027-01-02). Candidate thumbnails and the full Claritas template files (13 .tsx + prompt.md + page-and-rules.md, fetched with mcp__jiro__get_component for earlier leads) came from the local caches; raw files copied untouched to backups/jiro-raw/pace-cleanings-llc/template/. Code base = the Vite port of Claritas from karens-cleaning-service-montgomery (passed Fannan 8.1 in round 1), which itself came from ebenezer-cleaning-services-indianapolis (8.2)."
+}
