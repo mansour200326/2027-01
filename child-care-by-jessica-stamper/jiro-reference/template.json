@@ -1,0 +1,19 @@
+{
+  "slug": "kids-learning-academy-landing-page-playora",
+  "name": "Kids Learning Academy Landing Page - Playora",
+  "preview_url": "https://jiro.build/preview/template/education-careers/kids-learning-academy-landing-page-playora",
+  "reference_image": "jiro-reference/template.webp",
+  "reference_image_live_full": "jiro-reference/template-live-full.webp",
+  "candidates_viewed": [
+    "kids-learning-academy-landing-page-playora",
+    "pet-daycare-landing-page-pawvie",
+    "pet-grooming-landing-page-pawlio",
+    "house-cleaning-landing-page-claritas",
+    "ai-english-learning-tutor-landing-page-learnai",
+    "ai-learning-meetup-landing-page-monday",
+    "longevity-wellness-landing-page-olea",
+    "popcorn-shop-landing-page-snozy"
+  ],
+  "supplementary": [],
+  "note": "Jiro MCP did not connect on 2027-01-02 (server needs re-authorisation). Template files are the raw Playora files fetched from Jiro for earlier childcare builds (copied to backups/jiro-raw/child-care-by-jessica-stamper/template/); candidate thumbnails are the cached cdn.jiro.build thumbnails, viewed as a contact sheet before choosing. The app ports Playora via the Nancy's Play & Learn port (passed Fannan at 8.1). City check: no Jiro templates used yet in Danielson, CT."
+}
